@@ -1,0 +1,9 @@
+test_admin_schedule (test_dashboard.DashboardTest.test_admin_schedule) ... ok
+test_readings (test_dashboard.DashboardTest.test_readings) ... ok
+test_roles (test_dashboard.DashboardTest.test_roles) ... ok
+test_simulation (test_dashboard.DashboardTest.test_simulation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.456s
+
+OK
